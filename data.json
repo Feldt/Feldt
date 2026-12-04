@@ -1,9 +1,9 @@
 {
  "query": "is:pr is:public author:Feldt",
  "stats": {
-  "prs": 3,
+  "prs": 2,
   "merged": 1,
-  "open": 2,
+  "open": 1,
   "repos": 2,
   "orgs": 1
  },
@@ -18,17 +18,6 @@
    "created": "2026-10-20T20:44:58Z",
    "merged": null,
    "tile": "dist/mission/cloudflare--workerd-7858.svg"
-  },
-  {
-   "repo": "cloudflare/workerd",
-   "org": "cloudflare",
-   "number": 7859,
-   "title": "Decode node:crypto cipher string output across update() and final()",
-   "url": "https://github.com/cloudflare/workerd/pull/7859",
-   "state": "open",
-   "created": "2026-10-20T21:04:34Z",
-   "merged": null,
-   "tile": "dist/mission/cloudflare--workerd-7859.svg"
   },
   {
    "repo": "cloudflare/lol-html",
